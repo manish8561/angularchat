@@ -1,2 +1,14 @@
-html, body { height: 100%; }
-body { margin: 0; background: #eef2f3; color: #1d2733; font-family: "Trebuchet MS", "Segoe UI", sans-serif; }
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(circle at 12% 18%, rgba(26, 155, 142, 0.14), transparent 34%),
+        radial-gradient(circle at 88% 82%, rgba(15, 28, 36, 0.08), transparent 36%),
+        linear-gradient(160deg, #e8f2f1 0%, #eef3f5 48%, #e6ecee 100%);
+    color: #0f1c24;
+    font-family: "Outfit", "Segoe UI", sans-serif;
+}
